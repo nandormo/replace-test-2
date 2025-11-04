@@ -2,3 +2,4 @@ this line was written in commit1
 this line was written in commit2
 this line was written in commit3 - the same time we wrote the secret
 this line was written in commit4 - the same time we removed the secret
+this line was written in commit5
