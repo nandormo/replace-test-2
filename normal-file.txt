@@ -1,1 +1,2 @@
 this line was written in commit1
+this line was written in commit2
